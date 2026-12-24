@@ -3,7 +3,7 @@
  # # 
 cd /tmp
 set -e 
-wget "https://github.com/tarek1902/IPAudioPRO-V2.5/raw/main/IPaudioPro.tar.gz.tar.gz"
+wget "https://raw.githubusercontent.com/tarek1902/IPAudioPRO-V2.5/raw/main/IPaudioPro.tar.gz.tar.gz"
 wait
 tar -xzf IPaudioPro.tar.tar.gz  -C /
 wait
